@@ -1,5 +1,9 @@
 # Changes in FBX SDK C# Bindings
 
+## [Unreleased]
+
+* Removed the obsolete `BadBracketingException` serialization constructor that produced warning SYSLIB0051 when compiling against .NET 10.
+
 ## [5.1.3] - 2026-01-28
 
 * Signed binaries on Windows and Mac
