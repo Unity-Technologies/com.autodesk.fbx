@@ -2,7 +2,7 @@
 
 ## [Unreleased]
 
-* Removed the obsolete `BadBracketingException` serialization constructor that produced warning SYSLIB0051 when compiling against .NET 10.
+* Suppressed warning SYSLIB0051 on the `BadBracketingException` serialization constructor when compiling against .NET 10. The constructor is kept for API compatibility.
 
 ## [5.1.5] - 2026-11-10
 
