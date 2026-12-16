@@ -1,5 +1,9 @@
 # Changes in FBX SDK C# Bindings
 
+## [Unreleased]
+
+* Suppressed warning SYSLIB0051 on the `BadBracketingException` serialization constructor when compiling against .NET 10. The constructor is kept for API compatibility.
+
 ## [5.1.5] - 2026-11-10
 
 * Update FBX SDK to 2020.3.11, which fixes the security vulnerabilities CVE-2026-10709 and CVE-2026-10710 (Autodesk advisory ADSK-SA-2026-0010).
